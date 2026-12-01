@@ -1,7 +1,7 @@
 # NTM: Space Mirmain
 **(Space & Steel Edition)**
 
-A custom fork of **NTM: Space** (HBM's Nuclear Tech Mod for Minecraft 1.7.10), created primarily for the [**Space & Steel**](https://github.com/JameH2/Hbm-s-Nuclear-Tech-GIT) modpack.
+A custom fork of **NTM: Space** (HBM's Nuclear Tech Mod for Minecraft 1.7.10), created primarily for the [**Space & Steel**](https://github.com/Mirmuin/SaS) modpack.
 
 This edition transforms space exploration from a simple late-game checklist into a true aerospace engineering challenge, brings greater realism to the night sky and celestial mechanics, and closes logistical loopholes to keep survival progression fair.
 
