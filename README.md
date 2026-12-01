@@ -1,5 +1,5 @@
 # NTM: Space Mirmain
-(Space & Steel Edition)
+**(Space & Steel Edition)**
 
 A custom fork of **NTM: Space** (HBM's Nuclear Tech Mod for Minecraft 1.7.10), created primarily for the **Space&Steel** modpack.
 
